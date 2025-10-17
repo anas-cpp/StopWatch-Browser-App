@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StopWatch Browser App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow"></div>
+
+  <div class="container">
+    <div class="title">STOPWATCH</div>
+
+    <div class="time-boxes">
+      <div class="box">
+        <div id="hour" class="value">00</div>
+        <div class="label">HRS</div>
+      </div>
+      <div class="box">
+        <div id="min" class="value">00</div>
+        <div class="label">MIN</div>
+      </div>
+      <div class="box">
+        <div id="sec" class="value">00</div>
+        <div class="label">SEC</div>
+      </div>
+      <div class="box">
+        <div id="msec" class="value">00</div>
+        <div class="label">MS</div>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="start()" class="btn">Start</button>
+      <button onclick="stop()" class="btn">Stop</button>
+      <button onclick="reset()" class="btn reset">Reset</button>
+    </div>
+  </div>
+
+  <footer>Designed by Anas ✨</footer>
+</body>
+<script src="script.js"></script>
+</html>
